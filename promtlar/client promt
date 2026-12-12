@@ -1,0 +1,174 @@
+project hacked minecraft client 
+-----------------------phase.1------------------------------------
+- name of the client DYTON v 1.0
+-----------------------AİM------------------------------------
+KillAura: Automatically attacks nearby players or mobs within range with optimal attack speed, target sorting, and hit validation.
+
+Triggerbot: Automatically swings and attacks the instant a target enters the crosshair without requiring manual clicking.
+
+AutoClicker: Simulates realistic mouse clicks at customizable CPS (Clicks Per Second) rates for smooth, legit-looking combat.
+
+Criticals: Forces critical hits on every attack by spoofing mini-jumps or packet movements without slowing down horizontal speed.
+
+Aimbot: Automatically snaps or smoothly rotates the player's crosshair toward targeted entities based on field of view (FOV) and priority settings.
+
+SmoothAim: Adds human-like smoothing, speed curves, and random jitter to aimbot targeting to bypass anticheat detection.
+
+AimAssist: Subtle aiming assistance that lightly tugs the crosshair toward targets only while manually moving the mouse.
+
+SilentAimbot / SilentAim: Redirects attack packets and rotations toward the target without visually snapping the client-side camera on screen.
+
+Reach: Extends maximum attack distance beyond the vanilla 3-block limit (configurable up to 6+ blocks).
+
+Hitboxes / Expand Hitbox: Enlarges target collision boxes so attacks register even when swinging slightly off-target.
+
+Backtrack: Delays incoming player position packets to allow hitting targets at their previous locations (compensates for lag/latency).
+
+BowAimbot / BowAim: Predicts target movement, arrow trajectory, and gravity drop to automatically aim bows, crossbows, or tridents.
+
+AutoArmor: Automatically equips the best available armor pieces from the inventory with custom tick delay.
+
+AutoWeapon / AutoSword: Automatically switches hotbar selection to the most effective weapon or tool before landing a hit.
+
+AntiBot: Detects and ignores anticheat-generated bot entities (invisible or fake NPCs) to prevent KillAura/Aimbot from targeting them.
+
+AutoTotem: Automatically moves a Totem of Undying into the off-hand slot when health drops below a specified threshold.
+
+
+----------------------visual----------------------------------
+ESP (Player / Mob / Item): Renders bounding boxes, skeletons, health bars, or custom overlays around entities through walls.
+
+Chams: Modifies entity models to render with solid, bright colors or glowing textures that remain visible behind walls.
+
+Tracers: Draws line indicators pointing directly from the screen center/crosshair to nearby players or entities.
+
+NameTags: Replaces standard Minecraft nametags with enlarged, customizable tags showing equipment, health, distance, and ping through obstacles.
+
+Storage ESP / ChestESP: Highlights chests, trapped chests, shulker boxes, ender chests, and barrels with color-coded bounding boxes.
+
+Fullbright: Sets maximum brightness across the entire world, eliminating shadows, dark areas, and the need for torches.
+
+X-Ray: Makes non-essential terrain blocks transparent to easily locate underground ores, caves, and structures.
+
+Freecam: Detaches the camera from the player model, allowing free movement through walls to spectate areas without physically moving.
+
+WorldColor / Weather: Customizes world ambiance, fog density, sky colors, and weather states (e.g., forcing clear weather or custom night visual effects).
+
+BlockESP: Highlights specific player-selected block types in the world (e.g., Spawners, Ancient Debris, Emerald Ore).
+
+Tracers / Target HUD: Displays active combat target details on screen (e.g., armor durability, current health, distance, headshot preview).
+
+Camera Clip: Prevents third-person camera perspective from colliding with and zooming in on adjacent blocks.
+
+NoRender: Disables laggy or distracting visuals such as explosions, fire overlay, boss bars, hurt camera tilt, blindness effects, or rain rendering.
+
+Motion Blur / Camera Effects: Adds cinematic motion blur, screen shake adjustments, or custom zoom levels (Zoom/Smooth Zoom).
+
+Crosshair: Replaces or customizes the standard crosshair with dynamic indicators, color changes, and hit markers.
+
+Item Physics / Item ESP: Enhances dropped item visuals with custom 3D rotation, custom dropped item labels, or glowing halos.
+
+Breadcrumbs: Leaves a visual line trace behind the player to show previously traveled paths.
+
+Trajectories: Predicts and displays the exact parabolic flight path for thrown objects (arrows, snowballs, ender pearls, potions).
+
+Hands / ViewModel: Adjusts item held positions (X, Y, Z offsets), weapon swing animations, scale, and arm transparency.
+
+
+---------------------movement-----------------------------------
+1. Speed & Velocity
+
+    Speed: Increases horizontal movement speed with various modes (e.g., Strafe, Hop, Vanilla, NCP, Vulcan).
+
+    Sprint: Automatically forces the player character to sprint constantly.
+
+    Velocity / Anti-Knockback: Reduces or completely eliminates incoming knockback from players or entities (with configurable X, Y, and Z axis multipliers).
+
+    Target Strafe: Automatically strafes in a circle around the active combat target (works seamlessly with KillAura).
+
+2. Flight & Vertical Movement
+
+    Fly: Allows free movement through the air (supports Creative, Jetpack, Glide,).
+
+    Air Jump: Enables jumping continuously while mid-air as if standing on a solid block.
+
+    High Jump: Significantly increases standard jump height.
+
+    Glide: Reduces fall velocity to let the player glide gently to the ground.
+
+    Spider / Wall Climb: Allows the player to climb up vertical walls like a spider.
+
+    Step: Allows the player to step up full blocks instantly without needing to jump (configurable step height up to 2+ blocks).
+
+3. Safety & Fall Control
+
+    NoFall: Prevents fall damage by spoofing ground status packets or resetting motion before landing.
+
+    SafeWalk: Prevents the player from walking off edges of blocks (automates the sneaking/shifting behavior at ledge borders).
+
+    FastLadder: Dramatically increases movement speed when climbing ladders and vines.
+
+    Parkour: Automatically triggers a jump whenever the player reaches the edge of a block.
+
+    Scaffold / BlockFly: Automatically places blocks beneath the player’s feet in real-time while walking or bridging.
+
+4. Environment & Utility
+
+    Jesus / WaterWalk: Enables walking and running across water and lava surfaces as if they were solid ground.
+
+    LiquidSpeed: Increases movement speed while submerged inside liquids (water/lava).
+
+    NoSlow / NoSlowdown: Cancels movement slowdowns caused by eating, drinking potions, drawing bows, blocking with shields, cobwebs, or soul sand.
+
+    EntitySpeed: Increases movement speed when riding entities (e.g., Horses, Pigs, Boats).
+
+    BoatFly: Allows flying freely while inside a boat or vehicle.
+
+    Blink: Temporarily holds back movement packets to allow silent movement, then teleports the player forward upon disabling (Desync).
+
+    LongJump: Launches the player forward across large gaps with extreme distance.
+
+    InventoryMove / InvMove: Allows full player movement and rotation while navigating inventory screens, chests, or GUIs.
+    
+    
+    ---------------------PLAYER / UTILITY---------------------
+
+    AutoEat: Automatically eats food from the hotbar/inventory when hunger drops below a set threshold.
+
+    AutoPot: Automatically throws or drinks splash potions of healing/speed/strength during combat.
+
+    FastPlace: Removes the placing delay to allow rapid placement of blocks, seeds, or items.
+
+    FastBreak: Increases block breaking speed and packet sending frequency for faster mining.
+
+    ChestStealer: Automatically loots all items from opened chests/containers in milliseconds.
+
+    InventoryCleaner / AutoArmor: Automatically drops useless items and organizes the inventory for optimal loadouts.
+
+---------------------WORLD---------------------
+
+    Nuker: Automatically breaks all surrounding blocks within a specified radius.
+
+    Timer: Speeds up or slows down the game tick rate, making actions happen faster or slower.
+
+    AutoBridge / Scaffold Settings: Advanced pathfinding and bridging techniques (Eagle, Godbridge, Breezily modes).
+
+    SpeedMine: Modifies block hit resets to mine blocks significantly faster.
+
+---------------------GUI / SYSTEM---------------------
+click guı
+colors 
+- purple 
+- black
+- white
+themas
+- purple orbit
+- grey gradiant
+- marble backround 
+(/home/alisafakaya/Masaüstü/client guı/marble asset.png)
+- spring
+- green
+----------custom crosshair--------------------
+Custom Crosshair: Completely replaces the vanilla crosshair with fully 
+customizable shape, size, thickness, gap, and outline. Supports continuous rotation 
+(spin speed), dynamic RGB/Rainbow effects, hitmarkers, and smooth transitions.

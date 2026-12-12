@@ -1,0 +1,65 @@
+tamam projemiz çok güzel ama önce yapılması gereken iyileştirmeler
+- fps boost
+- custom model
+- uı/ux
+- görsel efektler
+- spinbot/antiaim
+- chams/esp özelleştirme
+- aimbot/silent_aim
+- bullettrack magic bullet eklensin
+- chams efekt kordinatlarını düzelt 
+- internetden 20 tane github repo su araştır linux için repoları çek ve decomple edip anla
+- hookları geliştir
+- chams ın etki alanını genişlet
+- third person ekle
+- her kodu dikkat ederek yaz
+- alias adını ise dyton yap ve menü tasarımınıda değiştirdir menüdeki yazal selüs uda dyton yap
+- herşey bittiğin de "bitti deha" yaz
+- şimdi olmasını istediğim özellikler 
+
+- istediğim uı tasarımı:Neverlose tarzı, modern, koyu temalı (dark mode) ve siberpunk estetiğine sahip profesyonel bir oyun hilesi/script konfigürasyon paneli (GUI) tasarla/kodla. Bu arayüzde kesinlikle şu tasarım dili ve bileşenler bulunmalıdır:
+
+--- RENK PALETİ VE GENEL YAPI ---
+- Arka plan: Koyu antrasit ve derin gece mavisi tonları (gece yarısı konsepti).
+- Vurgu rengi: Parlak turkuaz / mavi (aktif toggle anahtarları, slider çubukları, hedef noktaları ve seçili alanlarda kullanılacak).
+- Sağ üst köşede "Save" (Kaydet) butonu ile sohbet, ayarlar ve arama ikonları konumlandırılmalı.
+
+--- SOL KENAR ÇUĞU (SIDEBAR) ---
+Sol tarafta sabit, ikonlu ve alt kategorilere ayrılmış dikey bir menü yer almalı:
+- Aimbot: Ragebot, Anti Aim, Legitbot[cite: 1]
+- Visuals: Players, Weapon, Grenades, Bomb, World, View[cite: 1]
+- Miscellaneous: Main, Inventory, Scripts, Configs[cite: 1]
+- En altta kullanıcı profili ve istatistik/durum bilgisi alanı bulunmalı[cite: 1].
+
+--- ANA İÇERİK ALANI VE 3D/2D KARAKTER ÖNİZLEME MODÜLÜ ---
+İki sütunlu (grid) düzen üzerine kurulmuş modüler yapı:
+- Sütun başlıkları altında (Örn: Spirit Lua, Main, Dodge BruteForce, Fakelag, Edge Yaw vb.)[cite: 1] gruplandırılmış paneller.
+- Özellikleri açıp kapatmak için modern yuvarlak toggle anahtarları[cite: 1].
+- Hassas değer ayarları için mavi dolgulu kaydırıcılar (sliders) (Örn: Recovery Delay, Variance, Min/Max Limit)[cite: 1].
+- Mod seçimi için açılır menü (dropdown) bileşenleri[cite: 1].
+- **Karakter Hitbox / Bone Önizleme Paneli:** Arayüzün bir köşesinde (veya ilgili aimbot sekmesinde), oyuncu modelinin (örneğin askeri taktik kıyafetli karakter) tam boy görseli ve üzerinde kafa, gövde, omuz, diz gibi eklem noktalarını gösteren interaktif "Ragebot Bones / Multipoints"[cite: 2] hedef noktaları yer almalı. Bu noktalar parlak mavi ve beyaz renklerle vurgulanarak hangi kemiklerin hedef alınacağını görsel olarak yönetmeyi sağlamalı[cite: 2].
+- Minimalist, temiz ve okunabilir yüksek teknoloji yazım tipi (typography)[cite: 1].
+
+- menü tasarımına eklenicek asset ler 
+path:/home/alisafakaya/İndirilenler/ana MENÜ ASSET.png || bu asset menünün ana girişi olucak burda hile tanıtılıcak credits (yapımcılar) hilelin en iyi özellikleri 
+- bu path de menüde kullan man gereken her ıcon var PATH:/home/alisafakaya/Masaüstü/proje/
+- menü de izon lar nasıl kullanıck anlatıyorum ıconlar asset olarak menünün solunda durucak tuşlar görünmez olucak bu şekilde bizi uğraştırmıyıcak da 
+- referans 
+- :/tmp/referans 3d karakter.png
+- :/tmp/referans menü.png
+- assetlerin doğru yerleşmesi için buton kordinatları
+1. Buton (ESP): X: ~15, Y: ~15 | Genişlik (W): ~135, Yükseklik (H): ~42
+
+2. Buton (CHAMS): X: ~15, Y: ~68 | Genişlik (W): ~135, Yükseklik (H): ~42
+
+3. Buton (AIM): X: ~15, Y: ~121 | Genişlik (W): ~135, Yükseklik (H): ~42
+
+4. Buton (COMBAT): X: ~15, Y: ~174 | Genişlik (W): ~135, Yükseklik (H): ~42
+
+5. Buton (HAREKET): X: ~15, Y: ~227 | Genişlik (W): ~135, Yükseklik (H): ~42
+
+6. Buton (HERŞEY): X: ~15, Y: ~280 | Genişlik (W): ~135, Yükseklik (H): ~42
+- menüye slider ekle 
+- menü referans görseli ile nerdeyse aynı olmalı tüm ekranı kaplamamalı !!!
+- path:
+s

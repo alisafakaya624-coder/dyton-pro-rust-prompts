@@ -1,0 +1,9 @@
+merhaba projemiz yarıda kaldı devam edermisin
+/home/alisafakaya/claude proje/world to screen.cpp
+/home/alisafakaya/gemini proje/mouse_event.cpp
+/home/alisafakaya/gemini/scr/guı.cpp
+/home/alisafakaya/gemini proje/scr/menü.h
+/home/alisafakaya/gemini proje/offset.h
+
+
+gibi dosyalarımız vardı tam hatrlamıyorum ama bide lütfennnn düzgün yap  silinmiş hepsi devam etsen olurmu??? :/
